@@ -55,6 +55,8 @@ Or visit the landing page:
 
 Available via the landing page.
 
+- [Claude Certification Practice (AI Cert Exams)](https://aicertexams.com/claude-certified-associate) — Free study guide and practice questions for Associate Foundations (CCAO-F), plus a 20-question no-signup diagnostic across Claude certification exams.
+
 ## Related Article
 
 **A Practical Guide to the Anthropic Claude Certifications**
